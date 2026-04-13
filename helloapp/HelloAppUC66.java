@@ -1,4 +1,4 @@
-public class HelloAppUC6.java {
+public class HelloAppUC66 {
 
     public static void main(String[] args) {
 
